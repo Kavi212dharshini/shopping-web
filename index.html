@@ -4,268 +4,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NEXORA | Beyond Digital</title>
+    <title>Shoppy - Fashion & Lifestyle Store</title>
     <link rel="stylesheet" href="style.css">
+    <script src="/script.js" defer></script>
 </head>
-<body>
+<body data-page="home">
 
-<!-- NAVIGATION -->
-<header class="navbar">
-    <a href="#home" class="logo">NEXORA<span>®</span></a>
+    <header class="navbar">
+        <a href="index.html" class="logo">Shoppy<span>.</span></a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="mens.html">Men</a>
+            <a href="womens.html">Women</a>
+            <a href="kids.html">Kids</a>
+            <a href="accessories.html">Accessories</a>
+            <a href="lifestyle.html">Lifestyle</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="wishlist.html">Wishlist ❤️</a>
+            <a href="cart.html">Cart 🛒 <span id="cart-count">0</span></a>
+        </nav>
+    </header>
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">Studio</a>
-        <a href="#services">Services</a>
-        <a href="#work">Work</a>
-    </nav>
-
-    <a href="#contact" class="nav-contact">Let's Talk <span>↗</span></a>
-</header>
-
-<!-- HERO -->
-<section class="hero" id="home">
-
-    <div class="orb orb-one"></div>
-    <div class="orb orb-two"></div>
-
+   
+<section class="hero">
     <div class="hero-content">
-        <div class="eyebrow">
-            <span class="live-dot"></span>
-            INDEPENDENT CREATIVE STUDIO
-        </div>
+        <span class="hero-tag">NEW SEASON COLLECTION</span>
 
-        <h1>
-            THINK<br>
-            <span class="outline">BEYOND</span><br>
-            DIGITAL<span class="blue-dot">.</span>
-        </h1>
+        <h1>Style That Speaks.<br>
+            Fashion That Inspires.</h1>
 
         <p>
-            We transform ambitious ideas into extraordinary
-            digital experiences. Strategy, creativity and
-            technology come together here.
+            Discover the latest fashion trends and lifestyle
+            essentials. Find your perfect style with Shoppy.
         </p>
 
-        <div class="hero-actions">
-            <a href="#work" class="button-primary">
-                Explore Our Work <span>↗</span>
-            </a>
-            <a href="#about" class="button-text">
-                Discover Studio ↓
-            </a>
-        </div>
-    </div>
-
-    <div class="hero-visual">
-        <div class="visual-ring ring-one"></div>
-        <div class="visual-ring ring-two"></div>
-
-        <img
-          src="https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?w=1000"
-          alt="Abstract futuristic digital artwork">
-
-        <div class="visual-label">
-            <span>01 / 04</span>
-            <strong>CREATIVE<br>FUTURES</strong>
-        </div>
-    </div>
-
-    <div class="hero-bottom">
-        <span>SCROLL TO EXPLORE</span>
-        <span>EST. 2026 — CREATIVE WORLDWIDE</span>
+        <a href="mens.html" class="shop-btn">Explore Collection →</a>
     </div>
 </section>
 
-<!-- MARQUEE -->
-<div class="marquee">
-    <div class="marquee-track">
-        <span>DESIGN ✳ INNOVATION ✳ TECHNOLOGY ✳ CREATIVITY ✳</span>
-        <span>DESIGN ✳ INNOVATION ✳ TECHNOLOGY ✳ CREATIVITY ✳</span>
-    </div>
-</div>
 
-<!-- ABOUT -->
-<section class="about section" id="about">
+    <section class="section">
+        <h2>Featured Products</h2>
+        <div class="product-grid" id="featured-products"></div>
+    </section>
 
-    <div class="section-top">
-        <span>01 — THE STUDIO</span>
-        <span>ABOUT NEXORA</span>
-    </div>
+    <section class="section">
+        <h2>New Arrivals</h2>
+        <div class="product-grid" id="new-arrivals"></div>
+    </section>
 
-    <div class="about-layout">
-        <h2>
-            We make<br>
-            <span>ordinary</span> ideas<br>
-            extraordinary.
-        </h2>
+    <section class="section">
+        <h2>Best Sellers</h2>
+        <div class="product-grid" id="best-sellers"></div>
+    </section>
 
-        <div class="about-right">
-            <div class="about-image">
-                <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1000"
-                     alt="Creative studio interior">
-            </div>
-
-            <p>
-                NEXORA is a conceptual creative studio focused
-                on modern design, digital experiences and
-                innovative solutions. We believe great design
-                creates meaningful connections.
-            </p>
-            <a href="#services" class="under-link">EXPLORE OUR APPROACH ↗</a>
-        </div>
-    </div>
-</section>
-
-<!-- SERVICES -->
-<section class="services section" id="services">
-
-    <div class="section-top">
-        <span>02 — WHAT WE DO</span>
-        <span>OUR EXPERTISE</span>
-    </div>
-
-    <h2 class="section-heading">
-        Ideas into<br><span>experiences.</span>
-    </h2>
-
-    <div class="service-list">
-
-        <div class="service-item">
-            <span class="service-number">01</span>
-            <div>
-                <h3>Digital Experiences</h3>
-                <p>Modern, responsive and engaging websites.</p>
-            </div>
-            <span class="service-arrow">↗</span>
-        </div>
-
-        <div class="service-item">
-            <span class="service-number">02</span>
-            <div>
-                <h3>Creative Design</h3>
-                <p>Visual identities with a unique personality.</p>
-            </div>
-            <span class="service-arrow">↗</span>
-        </div>
-
-        <div class="service-item">
-            <span class="service-number">03</span>
-            <div>
-                <h3>UI / UX Design</h3>
-                <p>Intuitive interfaces and user experiences.</p>
-            </div>
-            <span class="service-arrow">↗</span>
-        </div>
-
-        <div class="service-item">
-            <span class="service-number">04</span>
-            <div>
-                <h3>Digital Innovation</h3>
-                <p>Creative technology and future-ready ideas.</p>
-            </div>
-            <span class="service-arrow">↗</span>
-        </div>
-
-    </div>
-</section>
-
-<!-- WORK -->
-<section class="work section" id="work">
-
-    <div class="section-top">
-        <span>03 — SELECTED WORK</span>
-        <span>2026 COLLECTION</span>
-    </div>
-
-    <h2 class="section-heading">
-        Selected <span>projects.</span>
-    </h2>
-
-    <div class="work-grid">
-
-        <article class="work-card large">
-            <div class="work-image">
-                <img src="images/future-finance.jpg"
-                     alt="Digital analytics website concept">
-                <span class="image-arrow">↗</span>
-            </div>
-            <div class="work-info">
-                <h3>Future Finance</h3>
-                <span>WEB DESIGN / 01</span>
-            </div>
-        </article>
-
-        <article class="work-card">
-            <div class="work-image">
-                <img src="images/visual-culture.jpg"
-                     alt="Creative graphic design concept">
-                <span class="image-arrow">↗</span>
-            </div>
-            <div class="work-info">
-                <h3>Visual Culture</h3>
-                <span>BRANDING / 02</span>
-            </div>
-        </article>
-
-        <article class="work-card">
-            <div class="work-image">
-                <img src="images/digital-space.jpg"
-                     alt="Web design concept">
-                <span class="image-arrow">↗</span>
-            </div>
-            <div class="work-info">
-                <h3>Digital Space</h3>
-                <span>DEVELOPMENT / 03</span>
-            </div>
-        </article>
-
-        <article class="work-card large">
-            <div class="work-image">
-                <img src="images/beyond-interface.jpg"
-                     alt="Modern user interface concept">
-                <span class="image-arrow">↗</span>
-            </div>
-            <div class="work-info">
-                <h3>Beyond Interface</h3>
-                <span>UI / UX / 04</span>
-            </div>
-        </article>
-
-    </div>
-</section>
-
-<!-- BIG STATEMENT -->
-<section class="statement">
-    <div class="statement-glow"></div>
-    <span>THE NEXT CHAPTER STARTS HERE</span>
-    <h2>MAKE IT<br><span>MATTER.</span></h2>
-    <p>Think different. Design better. Create beyond.</p>
-    <a href="#contact" class="button-primary">Start a Conversation ↗</a>
-</section>
-
-<!-- CONTACT -->
-<section class="contact section" id="contact">
-
-    <div class="section-top">
-        <span>04 — GET IN TOUCH</span>
-        <span>LET'S CONNECT</span>
-    </div>
-
-    <h2>Have an idea?<br><span>Let's create it.</span></h2>
-
-    <a href="mailto:hello@nexora.example" class="contact-email">
-        hello@nexora.example ↗
-    </a>
-</section>
-
-<!-- FOOTER -->
-<footer>
-    <a href="#home" class="logo">NEXORA<span>®</span></a>
-    <p>CREATIVITY HAS NO LIMITS.</p>
-    <a href="#home">BACK TO TOP ↑</a>
-    <small>© 2026 NEXORA CREATIVE STUDIO</small>
-</footer>
+    <footer>© 2026 Shoppy. All Rights Reserved.</footer>
 
 </body>
 </html>
